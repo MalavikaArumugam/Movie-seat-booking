@@ -1,0 +1,36 @@
+/* ===============================
+   ADMIN DASHBOARD STYLES
+================================ */
+
+.MuiCard-root {
+  border-radius: 16px !important;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.35) !important;
+  background: rgba(255, 255, 255, 0.08) !important;
+  backdrop-filter: blur(10px);
+}
+
+.dashboard-container {
+  padding: 30px;
+}
+
+.dashboard-title {
+  font-size: 28px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.dashboard-card-title {
+  font-size: 18px;
+  opacity: 0.85;
+}
+
+.dashboard-card-value {
+  font-size: 34px;
+  font-weight: bold;
+  margin-top: 8px;
+}
+
+.clear-btn {
+  margin-top: 30px !important;
+}
+
